@@ -23,3 +23,16 @@ if st.button("Predict Exam Score"):
     prediction = max(0, min(100, prediction))
 
     st.success(f"Predicted Exam Score: {prediction:.2f}")
+
+
+    # Divider
+st.markdown("---")
+
+# Links Section
+st.subheader("🔗 Explore More")
+st.markdown(
+    "[Live App](https://student-score-prediction-wkf7gbq2trveycq7nupm77.streamlit.app/)"
+)
+st.markdown(
+    "[GitHub Repo](https://github.com/Spac3cadet19/student-score-prediction)"
+)
